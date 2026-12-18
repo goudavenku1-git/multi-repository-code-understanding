@@ -1,0 +1,16 @@
+Rank,Feature ID,Feature,Reach (assumed users/quarter),Impact,Confidence (fraction),Effort (person-weeks),RICE score,MVP,Evidence signal,Rationale
+1,F01,Read-only repository connection and indexing,800,3,0.8,4,480.0,Yes,P1/P3/P4,Required to scope and prepare evidence
+2,F02,Citation-grounded cross-repository answers,750,3,0.8,4,450.0,Yes,P1/P2,Core answer and source verification
+3,F03,Dependency and impact map,700,3,0.8,5,336.0,Yes,P1/P2/P4,Explain relations and report scoped impact
+4,F10,Continuous index refresh,500,2,0.65,5,130.0,No,P3,Manual refresh/status included in F01; auto refresh later
+5,F05,Budget and usage estimator,400,2,0.6,4,120.0,No,Project 1 cost signal,Useful but not part of comprehension MVP
+6,F04,Saved question history,450,1,0.7,3,105.0,No,P1,Useful after core workflow
+7,F11,Workspace search filters and tags,350,1,0.7,3,81.67,No,P1,Advanced search refinement
+8,F07,IDE extension,450,2,0.5,6,75.0,No,P1,Alternate interface; web pilot first
+9,F06,Team shared reports,350,1,0.6,3,70.0,No,P1,Collaboration after individual report
+10,F08,Automated PR change impact,350,2,0.55,6,64.17,No,P1/P4,Requires integration and permissions review
+11,F13,Export architecture diagram formats,250,1,0.65,3,54.17,No,P1,Basic report already in F03
+12,F14,Natural-language onboarding tours,300,0.5,0.6,2,45.0,No,Project 1 learning signal,Guidance after validation
+13,F09,GitLab connector,250,1,0.5,4,31.25,No,P1,Expand provider after GitHub pilot
+14,F12,Organization admin analytics,200,1,0.5,5,20.0,No,P4,Requires consented data and admin workflow
+15,F15,Slack notifications for stale reports,200,0.5,0.5,3,16.67,No,P3,Optional notification integration

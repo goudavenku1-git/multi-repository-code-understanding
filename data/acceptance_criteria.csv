@@ -1,0 +1,37 @@
+Criterion ID,Story ID,Given,When,Then,Status
+US01-AC1,US01,a developer starts a connection,authorization is presented,requested scopes are shown as read-only; no write scope is requested,Not tested in production
+US01-AC2,US01,a developer declines authorization,the flow returns,no connection or token is retained; retry is offered,Not tested in production
+US01-AC3,US01,authorization succeeds,the repository picker loads,only accessible repositories and permitted metadata are returned,Not tested in production
+US02-AC1,US02,the picker lists allowed demo repositories,the user selects two or more,selection summary lists precisely those repositories,Not tested in production
+US02-AC2,US02,fewer than two repositories are selected,the user attempts to continue,cross-repository mode remains disabled and guidance is displayed,Not tested in production
+US02-AC3,US02,an unauthorized repository exists,the picker is rendered,no restricted source content is shown and the repo cannot be selected,Not tested in production
+US03-AC1,US03,selected repositories begin indexing,status changes,"each selected repository shows pending, ready, or failed state",Not tested in production
+US03-AC2,US03,an index is ready,the status row is viewed,"repository, branch, revision and freshness are visible",Not tested in production
+US03-AC3,US03,any selected repository is not ready or stale,the question flow is requested,answering is blocked until selected scope is ready and fresh,Not tested in production
+US04-AC1,US04,an indexing attempt fails,the user selects retry,only failed authorized items are retried and status is updated,Not tested in production
+US04-AC2,US04,repository permission is revoked,the next retrieval is attempted,access is denied and cached restricted evidence is invalidated,Not tested in production
+US04-AC3,US04,the user changes selected repositories,a new question is attempted,scope and snapshot are refreshed; no previous out-of-scope evidence is reused,Not tested in production
+US05-AC1,US05,scope is ready,a nonempty question is submitted,request includes only selected authorized snapshots,Not tested in production
+US05-AC2,US05,the input is blank,the user selects Ask,submission is prevented and required input guidance is shown,Not tested in production
+US05-AC3,US05,a question cannot be answered from available evidence,the system returns,it explicitly states insufficient evidence rather than asserting unsupported facts,Not tested in production
+US06-AC1,US06,a question has supported findings,an answer is generated,each material claim links to at least one accessible source citation,Not tested in production
+US06-AC2,US06,a claim lacks reliable evidence,the answer is displayed,the claim is marked uncertain or omitted with a clear limitation,Not tested in production
+US06-AC3,US06,selected access changes during a request,results are rendered,restricted findings are withheld and scope revalidation is required,Not tested in production
+US07-AC1,US07,an answer or edge includes a valid citation,the user opens it,"repo, file, revision, line range and relevant snippet are shown",Not tested in production
+US07-AC2,US07,the referenced snapshot is stale or missing,citation is opened,it is marked unavailable/stale and refresh is offered,Not tested in production
+US07-AC3,US07,a citation points outside authorized scope,it is requested,content and sensitive metadata are withheld; user sees an access message,Not tested in production
+US08-AC1,US08,an answer is limited to selected sources,the answer is displayed,the exact scope and limitations are visible,Not tested in production
+US08-AC2,US08,unsupported dependencies are suspected,answer is generated,unknown dependencies are labeled and no restricted repo contents are disclosed,Not tested in production
+US08-AC3,US08,the user chooses to ask another question,the question screen opens,previous selected scope is shown and the question can be edited,Not tested in production
+US09-AC1,US09,supported relations exist,the map loads,only authorized selected nodes and evidence-backed directional edges appear,Not tested in production
+US09-AC2,US09,an edge direction is displayed,the user inspects the label,consumer/provider relationship and dependency type are explained in text,Not tested in production
+US09-AC3,US09,a dependency cannot be verified,the map is rendered,no unverified edge is presented as a confirmed fact,Not tested in production
+US10-AC1,US10,multiple services are displayed,the user filters on one service,the map shows matching relationships and retains a visible clear-filter action,Not tested in production
+US10-AC2,US10,an evidence-backed edge is selected,edge detail opens,the relation and at least one supporting citation are available,Not tested in production
+US10-AC3,US10,no edges match a selected filter,the map updates,an empty state describes how to clear the filter,Not tested in production
+US11-AC1,US11,an answer and map are available,the user generates a report,"report includes question, selected scope, supported findings, citations and limitations",Not tested in production
+US11-AC2,US11,permissions have changed,the user exports,authorization is rechecked and restricted findings are not exported,Not tested in production
+US11-AC3,US11,a report is generated,the user saves or copies it,no repository modification or PR is made,Not tested in production
+US12-AC1,US12,the report is displayed,the user selects useful or not useful,a feedback state is shown with optional comments,Not tested in production
+US12-AC2,US12,the user submits feedback without comments,a rating is present,feedback is accepted without requiring personal data,Not tested in production
+US12-AC3,US12,feedback is captured for metrics,analytics is recorded,only consented minimal metadata is captured; raw repository code is excluded by default,Not tested in production

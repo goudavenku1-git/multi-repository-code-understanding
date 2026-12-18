@@ -1,0 +1,13 @@
+Story ID,Feature ID,As a,I want,So that,Prototype screens,Priority,Status
+US01,F01,Developer,authorize a read-only repository connection,I can investigate without granting write access,S1–S2,High,Proposed
+US02,F01,Developer,select the repositories in scope,answers use only relevant sources,S2,High,Proposed
+US03,F01,Developer,see index state and snapshot metadata,I know whether evidence is ready,S3,High,Proposed
+US04,F01,Tech lead,recover from indexing and access failures,I can safely proceed only after sources are valid,S3,High,Proposed
+US05,F02,Developer,ask a cross-repository question,I can investigate a change across services,S4,High,Proposed
+US06,F02,Developer,receive a grounded answer with citations,I can verify claims before acting,S5,High,Proposed
+US07,F02,Reviewer,inspect source file and exact lines,I can check whether a citation supports the claim,S7,High,Proposed
+US08,F02,Developer,understand answer limits and refine the question,I do not mistake uncertainty for certainty,S4–S5,High,Proposed
+US09,F03,Developer,view a directional dependency map,I can see which services consume a contract,S6,High,Proposed
+US10,F03,Reviewer,inspect a dependency edge and filter by service,I can focus on relevant impact,S6–S7,High,Proposed
+US11,F03,Tech lead,export a read-only impact report,I can share the scoped findings before editing,S8,High,Proposed
+US12,F03,Developer,provide feedback on the report,the team can prioritize better understanding,S8,Medium,Proposed

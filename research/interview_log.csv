@@ -1,0 +1,11 @@
+Planned participant ID,Role,Consent confirmed,Date,Current workflow,P1 evidence,P2 evidence,P3 evidence,P4 evidence,Contradictions,Follow-up,Status
+D01,CS student,Unconfirmed,,Almost daily,Yes; difficult connections among files/modules/repos in large projects,Incorrect code; misunderstood requirements; outdated solutions; incompatible existing code,Outdated solutions,Not reported,,Project-wide context; accurate debugging; architecture-aware solutions,Supplied questionnaire; verification/consent pending
+D02,Not specified,Unconfirmed,,Almost daily,Yes; dependencies and relationships,Incorrect/incomplete suggestions; debugging errors; complex code,Not reported,Not reported,,Multi-repo understanding; accuracy; context; reliable debugging,Supplied questionnaire; verification/consent pending
+D03,Not specified,Unconfirmed,,Almost daily,"Yes, sometimes; large projects",Inaccurate/nonworking code; confusing explanations; repeated prompts; outdated logic; missed requirements,Outdated solutions,Not reported,,Entire projects and multiple repos; accuracy; clear changes and dependencies,Supplied questionnaire; verification/consent pending
+D04,Not specified,Unconfirmed,,Almost daily,"Yes, sometimes; finding function usage",Incorrect/incomplete code; difficult explanations; mismatch with requirements,Not reported,Not reported,D04 AI-drafting cue,Accuracy; better explanations; whole-project context; error correction,Supplied questionnaire; verification/consent pending
+D05,Not specified,Unconfirmed,,Frequently,Yes; connections across modules and repos,Incorrect code; misunderstood requirements; complicated explanations,Not reported,Not reported,,Project-wide understanding; accuracy; debugging; file/repo connections,Supplied questionnaire; verification/consent pending
+D06,,,,,,,,,,,Not conducted
+D07,,,,,,,,,,,Not conducted
+D08,,,,,,,,,,,Not conducted
+D09,,,,,,,,,,,Not conducted
+D10,,,,,,,,,,,Not conducted

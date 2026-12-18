@@ -1,0 +1,5 @@
+Theme ID,Theme,Response IDs,Mentions (of 5 supplied),% of 5,Mentions excluding D04 (of 4),% excluding D04
+R1,Incorrect/incomplete or nonworking AI answers,"D01,D02,D03,D04,D05",5,100,4,100
+R2,Difficulty understanding cross-repo dependencies,"D01,D02,D03,D04,D05",5,100,4,100
+R3,Demand for better project-wide context,"D01,D02,D03,D04,D05",5,100,4,100
+R4,Confusing or complicated explanations,"D03,D04,D05",3,60,2,50

@@ -1,0 +1,6 @@
+Response ID,Reported role,Tools,Usage,Problems,Cross-repository difficulty,Incorrect/incomplete frequency,Verification,Requested improvements,Provenance
+SIM01,Fictional frontend developer,ChatGPT; Cursor; Copilot,Daily,Conflicts with existing components,Yes; frontend/backend,Few times/week,Browser tests; logs; docs,Frontend/backend dependencies,AI-generated example; NOT a participant
+SIM02,Fictional backend developer,Claude; ChatGPT; Copilot,Almost daily,Misses business logic and API requirements,Yes; microservices,Occasionally,Unit/API tests; code review,Dependency visualization; source citations,AI-generated example; NOT a participant
+SIM03,Fictional CS student,ChatGPT; Gemini,3–4 times/week,Overly complicated solutions,Limited experience,Occasionally,Run programs; tutorials,Simple explanations; debugging,AI-generated example; NOT a participant
+SIM04,Fictional full-stack developer,Cursor; Claude; Copilot,Daily,Loses project context,Yes; dependent services,Several times/week,Automated tests; code review,Cross-repo search; impact analysis,AI-generated example; NOT a participant
+SIM05,Fictional intern,ChatGPT; Copilot; Gemini,Almost daily,Slow; outdated; unsupported libraries,Yes; onboarding,Sometimes,Docs; tests; senior guidance,Project-wide explanations; citations; speed,AI-generated example; NOT a participant

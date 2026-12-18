@@ -1,0 +1,5 @@
+ID,Metric,Numerator / value,Denominator,Proposed target,Current baseline,Current result,Measurement
+M1,Dependency identification accuracy,Correct required dependencies identified,Required dependencies in known answer key,>=90%,,,"Controlled tasks, manually score false positives separately"
+M2,Time to correct answer,Median elapsed seconds for correct completed tasks,Completed correct tasks (count reported separately),>=25% lower than current workflow,,,Timed comparable baseline and prototype tasks; report incomplete tasks
+M3,Valid citation rate,Citations where accessible repo/revision/lines support claim,Citations audited,>=95%,,,Manual audit; track unsupported claims separately
+M4,Unauthorized exposure incidents,Confirmed unauthorized disclosures,Number of access-control tests reported separately,0 observed; any incident blocks release,,,"Adversarial tests of retrieval, answer, export; zero is not proof of safety"

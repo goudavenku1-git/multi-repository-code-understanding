@@ -1,0 +1,5 @@
+Hypothesis,Project 1 primary theme,Review count,Review denominator,Status,Source
+P1,Context / architecture,25,112,Hypothesis; no interviews,https://github.com/goudavenku1-git/ai-coding-tools-competitor-analysis/blob/main/data/pain_points.csv
+P2,Accuracy / verification,29,112,Hypothesis; no interviews,https://github.com/goudavenku1-git/ai-coding-tools-competitor-analysis/blob/main/data/pain_points.csv
+P3,Reliability / latency,13,112,Hypothesis; no interviews,https://github.com/goudavenku1-git/ai-coding-tools-competitor-analysis/blob/main/data/pain_points.csv
+P4,Scope / control,7,112,Hypothesis; no interviews,https://github.com/goudavenku1-git/ai-coding-tools-competitor-analysis/blob/main/data/pain_points.csv
